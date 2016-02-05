@@ -1,4 +1,4 @@
-■■ルール■■
+■■ルール■■<br />
 ・プレイヤーが総当りで、各100回ずつじゃんけんを行います。あいこも1回と数えます。
 
 ・1回のじゃんけんでは、グーで勝つと3ポイント、グー以外で勝つと6ポイントが入ります。
@@ -9,23 +9,23 @@
 ・最終的に勝ち点の合計が最も多いプレイヤーが優勝です。
 　勝ち点が同点の場合は、総獲得ポイントが多い方を優勝とします。
 
-■■参戦方法■■
+■■参戦方法■■<br />
 ・コンパイラのバージョンは1.6としてください。
 
-・皆さんは、janken_battle.players以下にある「YourCode.java」の以下の2つのメソッドを実装してください。
-　◇String getName()
-　　→結果表示に使うプレイヤーの名前を入力してください。
-　◇public Hand getHand(List<Hand> myHands, List<Hand> enemyHands)
-　　→このメソッドが1回のじゃんけんごとに呼ばれます。
-　　　List<Hand> myHands, List<Hand> enemyHandsには、自分と相手がここまでに出した手が順番に並んでいます。
-　　  リストの情報を活用し戦略を立てて、Hand.G、Hand.C、Hand.Pのいずれかを返してください。
+・皆さんは、janken_battle.players以下にある「YourCode.java」の以下の2つのメソッドを実装してください。<br />
+　◇String getName()<br />
+　　→結果表示に使うプレイヤーの名前を入力してください。<br />
+　◇public Hand getHand(List\<Hand\> myHands, List\<Hand\> enemyHands)<br />
+　　→このメソッドが1回のじゃんけんごとに呼ばれます。<br />
+　　　List\<Hand\> myHands, List\<Hand\> enemyHandsには、自分と相手がここまでに出した手が順番に並んでいます。<br />
+　　  リストの情報を活用し戦略を立てて、Hand.G、Hand.C、Hand.Pのいずれかを返してください。<br />
 
 ・janken_battle.players以下には「YourCode.java」以外に5種類のサンプルを用意していますので、実装時の参考にしてください。
 
 ・janken_battle.Main.javaを実行するとjanken_battle.players以下の全プレイヤーが本番と同条件で戦います。
   デバッグをする場合や、サンプル相手に腕試しをしたい場合に活用してください。
 
-■■注意事項■■
+■■注意事項■■<br />
 ・Math.random()等の乱数生成関数は使用禁止です。何度実行しても同じ結果が出るプログラムを書いて下さい。
 
 ・同じ理由で、日付時刻による処理分岐も禁止です。
